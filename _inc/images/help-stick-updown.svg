@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 54 54" xmlns:bx="https://boxy-svg.com"
+    width="54px" height="54px">
+    <rect id="Artboard1" x="0" y="0" width="54" height="54" style="fill: none;" />
+    <!-- Minimalist Base (Left) -->
+    <path d="M8 44H30" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" />
+
+    <!-- Shaft (Left) -->
+    <path d="M19 43V22" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" />
+
+
+    <!-- Ball Top (Left) -->
+    <circle cx="19" cy="15" r="7.5" fill="#FFFFFF" />
+
+    <!-- Up & Down Arrows (Right) -->
+    <path d="M36 21L42 15L48 21M36 33L42 39L48 33" stroke="#FFFFFF" stroke-width="4"
+        stroke-linecap="round" stroke-linejoin="round" />
+</svg>

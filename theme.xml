@@ -311,10 +311,16 @@ Licnese: Creative Commons CC-BY-NC-SA
 			<fontPath>${fontBold}</fontPath>
 			<textColor>${helpTextColor}</textColor>
 			<iconColor>${helpTextColor}</iconColor>
-			<iconA>./_inc/images/help-button-east.svg</iconA>
-			<iconB>./_inc/images/help-button-south.svg</iconB>
-			<iconX>./_inc/images/help-button-north.svg</iconX>
-			<iconY>./_inc/images/help-button-west.svg</iconY>
+			<iconUpDown>./_inc/images/help-stick-updown.svg</iconUpDown>
+         	<iconLeftRight>./_inc/images/help-stick-leftright.svg</iconLeftRight>
+			<iconB>./_inc/images/help-button-lower-1.svg</iconB>
+			<iconA>./_inc/images/help-button-lower-2.svg</iconA>
+			<iconR>./_inc/images/help-button-lower-3.svg</iconR>
+			<iconY>./_inc/images/help-button-upper-1.svg</iconY>
+			<iconX>./_inc/images/help-button-upper-2.svg</iconX>
+			<iconL>./_inc/images/help-button-upper-3.svg</iconL>
+			<iconStart>./_inc/images/help-button-start.svg</iconStart>
+			<iconSelect>./_inc/images/help-button-select.svg</iconSelect>
 		</helpsystem>
 		<!-- System Backgrounds -->
 		<image name="background-art" extra="true">
