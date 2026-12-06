@@ -468,29 +468,36 @@ based on 1920 x 1080
 	<!-- Detailed - Metadata Off -->
 
 	<view name="detailed, gamecarousel" ifSubset="metadata:off" >
-	<video name="md_video">
-			<pos>0.255 0.48</pos>
-			<maxSize>0.386 0.40</maxSize>
+		<video name="md_video">
+			<pos>0.26 0.427</pos>
+			<maxSize>0.56 0.68</maxSize>
+			<zIndex>7</zIndex>
+			<roundCorners>0.01</roundCorners>
 			<visible>true</visible>
 		</video>
 		<image name="md_marquee">
-			<pos>0.37 0.30</pos>
+			<pos>0.4 0.14</pos>
 			<maxSize>0.21 0.16</maxSize>
+			<zIndex>10</zIndex>
 			<visible>${visiblemix}</visible>
 		</image>
 		<image name="md_image">
-			<pos>0.255 0.48</pos>
-			<maxSize ifSubset="media-type:image">0.42 0.42</maxSize>
-			<maxSize ifSubset="media-type:boxart">0.42 0.42</maxSize>
-			<maxSize ifSubset="media-type:miximage">0.386 0.35</maxSize>
+			<pos>0.26 0.427</pos>
+			<maxSize ifSubset="media-type:image">0.52 0.65</maxSize>
+			<maxSize ifSubset="media-type:boxart">0.52 0.65</maxSize>
+			<maxSize ifSubset="media-type:miximage">0.50 0.60</maxSize>
+			<zIndex>5</zIndex>
+			<roundCorners>0.01</roundCorners>
 			<visible>true</visible>
 			<visible ifSubset="media-type:boxart">false</visible>
 		</image>
 		<image name="md_thumbnail">
 			<pos>0.04 0.58</pos>
-			<pos ifSubset="media-type:boxart">0.255 0.48</pos>
+			<pos ifSubset="media-type:boxart">0.26 0.427</pos>
 			<maxSize>0.16 0.18</maxSize>
-			<maxSize ifSubset="media-type:boxart">0.42 0.42</maxSize>
+			<maxSize ifSubset="media-type:boxart">0.52 0.65</maxSize>
+			<zIndex>6</zIndex>
+			<roundCorners>0.01</roundCorners>
 			<visible>${visiblemix}</visible>
 			<visible ifSubset="media-type:boxart">true</visible>
 		</image>
